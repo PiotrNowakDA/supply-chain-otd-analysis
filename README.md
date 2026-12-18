@@ -189,10 +189,10 @@ supply-chain-otd-analysis/
 │   └── supply_chain_otd_analysis.ipynb        # Kompletny notebook z Google Colab (kod + wykresy)
 └── images/
     ├── dashboard_overview.png                 # Zrzut ekranu dashboardu z Tableau Public
-    ├── 01_delay_distribution_heatmap.png      # Wykres 1A + 1B (rozkład odchylenia + heatmapa)
-    ├── 02_shipping_mode_sla.png               # Wykres 2A + 2B (awaryjność i SLA metod wysyłki)
-    ├── 03_regions_delay_analysis.png          # Wykres 3A + 3B (wolumen i % opóźnień wg regionu)
-    ├── 04_categories_delay_analysis.png       # Wykres 4A + 4B (Top 15 kategorii wg wolumenu i %)
+    ├── 01_delay_distribution_heatmap.png      # Wykres 1 A + B (rozkład odchylenia + heatmapa)
+    ├── 02_shipping_mode_sla.png               # Wykres 2 A + B (awaryjność i SLA metod wysyłki)
+    ├── 03_regions_delay_analysis.png          # Wykres 3 A + B (wolumen i % opóźnień wg regionu)
+    ├── 04_categories_delay_analysis.png       # Wykres 4 A + B (Top 15 kategorii wg wolumenu i %)
     └── 05_revenue_vs_late_rate_bubble.png     # Wykres 5 (Late Rate vs Revenue & Profit at Risk)
 ```
 

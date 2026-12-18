@@ -1,0 +1,14 @@
+# Lokalne zbiory danych (pobierane przez kagglehub)
+*.csv
+*.xlsx
+
+# Pliki tymczasowe Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
